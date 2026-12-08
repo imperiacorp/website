@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy · Gasp</title>
+<meta name="description" content="How Gasp keeps gifts and reaction videos private: encrypted on your iPhone, readable only by the people they are meant for.">
+<link rel="stylesheet" href="/style.css">
+<link rel="icon" href="/gasp/icon.svg" type="image/svg+xml">
+</head>
+<body>
+<header class="site"><a href="/">Imperiacorp</a></header>
+<main>
+<h1>Privacy policy</h1>
+<p class="muted">Gasp: Gift Reveal &amp; Reactions · Last updated 8 December 2026</p>
+<p class="lead">Gifts and reaction videos are encrypted on your iPhone before they leave it. We cannot open them. The app sends us only anonymous counts and crash reports, never what you wrap, write or record.</p>
+
+<h2>No account</h2>
+<p>Gasp has no sign-up and no server of its own. Gifts and reactions are stored in Apple’s iCloud (CloudKit), in the app’s public database. Sending a gift or a reaction needs you to be signed in to iCloud on your iPhone; opening a gift does not. Apple gives the app a random identifier for your iCloud account in this app only. It is not your name, email or Apple Account, and we cannot see who it belongs to.</p>
+
+<h2>A gift</h2>
+<ul>
+<li><strong>What it holds:</strong> the photo, the note, the sender’s name, the recipient’s name if given, and a public key the reaction is encrypted to.</li>
+<li><strong>How it is protected:</strong> all of this is encrypted on the sender’s iPhone with a random key. The key is only in the gift’s link, in the part after “#”, which browsers never send to a server. Without the link nobody can read the gift, including us.</li>
+<li><strong>What stays open:</strong> to work, the stored gift keeps a format number, which paper it uses, and when it expires. None of these say who sent it or to whom.</li>
+<li><strong>Who can open it:</strong> anyone who has the link. If a link is forwarded, the people it reaches can open the gift too.</li>
+<li><strong>The photo check:</strong> before a gift is sent, the app checks the photo for nudity on your iPhone. The photo is not sent anywhere for this, and the result is not kept or reported.</li>
+</ul>
+
+<h2>A reaction video</h2>
+<ul>
+<li><strong>Your choice:</strong> the camera records only if the recipient taps “Record and unwrap”. Unwrapping without recording is always offered. Recording can be paused at any time and stops shortly after the gift is open, at most after 30 seconds.</li>
+<li><strong>On your iPhone first:</strong> the recipient watches their video before deciding. It leaves the phone only if they tap “Send”.</li>
+<li><strong>Only the sender can see it:</strong> it is encrypted on the recipient’s iPhone to the sender’s key, together with the recipient’s name and timing details. Only the sender’s iPhone can decrypt it; we cannot, and neither can other people who have the gift’s link.</li>
+<li><strong>What stays open:</strong> the stored reaction keeps a random tag that lets the sender’s app find reactions to that one gift, and whether the gift was opened or a video was sent. The tag is different for every gift and says nothing about who anyone is.</li>
+<li><strong>What the sender can do:</strong> save the video and share it, for example to Photos or social networks. The consent screen says this before recording.</li>
+</ul>
+<p>No face recognition and no face tracking: the video is just a video.</p>
+
+<h2>How long things are kept</h2>
+<ul>
+<li>A gift and its reactions expire 60 days after the gift was made.</li>
+<li>The sender can delete a gift at any time, and the recipient their reaction. “Delete all my data” in Settings deletes everything you sent from iCloud and from your iPhone.</li>
+<li>Expired records are removed by the app of the person who made them, the next time they open Gasp. If they never open it again, the record stays in iCloud, still encrypted: a gift nobody can read without its link, a reaction only its sender can read.</li>
+<li>On your iPhone, the list of gifts you sent is in your iPhone’s iCloud or computer backup, so a restored iPhone keeps it. The key that decrypts reactions never leaves the iPhone that made it, so reactions not yet downloaded cannot be read on a new iPhone.</li>
+</ul>
+
+<h2>Reports and blocking</h2>
+<ul>
+<li>When you report a gift, the app prepares an email from your own mail app with the gift’s link and your reason. The link lets us open that gift to review it. When you report a reaction video, the email has the video attached. Nothing is sent unless you send the email.</li>
+<li>We use reports only to review them and remove what breaks the <a href="/gasp/terms/">Terms of Use</a>, within 24 hours. We delete report emails once handled, or on request.</li>
+<li>Blocking a sender keeps their public key in a list on your iPhone. The list is not sent anywhere.</li>
+</ul>
+
+<h2>What the app sends to us</h2>
+<h3>Anonymous usage counts</h3>
+<p>To learn how to make the app better, it sends a few signals through <a href="https://telemetrydeck.com/privacy/">TelemetryDeck</a>, a privacy-focused analytics service from Germany. The full list: a gift was sent (and which paper, and whether it had a note), a gift was opened (from a link or pasted), the choice on the camera screen (record or not), the choice after watching one’s reaction (sent, saved or deleted), a video was saved or shared, and “Wrap something back” was tapped.</p>
+<ul>
+<li>Never included: photos, videos, notes, names, links or anything that identifies a gift. A sender’s and a recipient’s signals cannot be connected.</li>
+<li>No advertising identifier and no tracking across apps or websites. TelemetryDeck receives a random identifier for the installation, which it hashes; nothing connects it to you.</li>
+<li>Turn it off at any time: Settings → Share anonymous usage. When it is off, nothing is sent.</li>
+</ul>
+<h3>Crash reports</h3>
+<p>When the app crashes or hits an error, it sends a technical report through <a href="https://sentry.io/privacy/">Sentry</a>, stored in Sentry’s EU region. A report holds the app and iOS version, the device model and where in the code the problem happened. It never holds your photos, videos, text, names, links, screenshots or your IP address.</p>
+
+<h2>The gift page</h2>
+<p>When a gift link opens in a browser, gift.imperiacorp.app shows a page that leads to the app. The page has no cookies, no analytics and no third-party code, and it never sends the gift’s key anywhere. Like any website, the hosting provider (Cloudflare) handles the request to deliver the page.</p>
+
+<h2>Permissions</h2>
+<ul>
+<li><strong>Camera and microphone:</strong> asked only after “Record and unwrap”, used only while you unwrap. You can turn off sound before recording.</li>
+<li><strong>Photos:</strong> you pick a photo with Apple’s picker, which gives the app only the photo you chose. Saving a video to Photos asks to add it.</li>
+<li><strong>Clipboard:</strong> the app reads it only when you tap Paste on “Have a gift link?”.</li>
+<li><strong>Calls:</strong> the app notices that a call started so it can pause recording. It learns nothing about the call.</li>
+</ul>
+
+<h2>Children</h2>
+<p>Gasp is for people 13 and older. It does not knowingly collect personal data from anyone, children included.</p>
+
+<h2>Your rights</h2>
+<p>You can delete what you sent at any time in the app. Usage counts and crash reports are anonymous, so we cannot link them to you or pick out yours. For anything about your data, or to have an email you sent us deleted, write to <a href="mailto:support@imperiacorp.app">support@imperiacorp.app</a>.</p>
+
+<h2>Changes</h2>
+<p>If this policy changes, the new version will be here with a new date.</p>
+
+<h2>Who we are</h2>
+<p>Gasp is made by Dmytro Honchar, Ukraine. Contact: <a href="mailto:support@imperiacorp.app">support@imperiacorp.app</a>.</p>
+<p class="muted"><a href="/gasp/terms/">Terms of Use</a> · <a href="/gasp/support/">Support</a></p>
+</main>
+<footer>© 2026 Dmytro Honchar · <a href="mailto:support@imperiacorp.app">support@imperiacorp.app</a></footer>
+</body>
+</html>
